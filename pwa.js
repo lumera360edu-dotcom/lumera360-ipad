@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator&&location.protocol!=='file:')window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js?v=22.4',{updateViaCache:'none'}).catch(e=>console.warn('Home-screen offline shell unavailable',e)),{once:true});
